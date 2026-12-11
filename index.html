@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="description" content="Under the Ash: an original game of civilian survival in a besieged city. Keep a small household alive by day, scavenge the ruins by night, and decide who you are when people knock on your door.">
 <title>Under the Ash</title>
 <meta name="claude:search" content="Under the Ash is an original side-view survival game about civilians sheltering in a ruined house during a siege. By day you craft, cook, heal and keep a small group alive; by night you scavenge dark buildings, sneak past bandits and make hard moral choices. A lamplit cut-away house drawn like a hand-painted diorama, with animated characters, a Story mode that ends with a ceasefire and an Unlimited Survival mode with seasons and a deeper life simulation. A wartime survival and base management game in the spirit of shelter-survival classics.">
 <meta name="theme-color" content="#0c0a09">
@@ -26,7 +27,7 @@ button.warn{background:#3a3340}
 button.on{background:#8a6a3a;border-color:#d8b878}
 button.dis,.dis button{opacity:.45;cursor:not-allowed}
 button.mini{padding:0 5px;font-size:12px;background:none;border:none;color:var(--dim)}
-.panel{background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.55);backdrop-filter:blur(2px)}
+.panel{background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.55);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
 .dim{color:var(--dim)}.small{font-size:12.5px}.bad{color:var(--bad)}.ok{color:var(--ok)}
 i{font-style:normal}
 
@@ -96,12 +97,12 @@ canvas.map{width:100%;border:1px solid var(--line);cursor:pointer;display:block}
 .settings{display:flex;flex-direction:column;gap:8px}
 .hurtflash{position:fixed;inset:0;background:radial-gradient(transparent 40%,rgba(160,20,10,.55));pointer-events:none;z-index:25;animation:fout .4s forwards}
 @keyframes fout{to{opacity:0}}
-#title{position:absolute;left:7vw;top:14vh;max-width:520px}
-#title h1{font-size:clamp(46px,7vw,86px);font-weight:normal;margin:0;letter-spacing:3px;text-shadow:0 4px 30px #000;color:#ece2cc}
+#title{position:absolute;left:7cqw;top:14cqh;max-width:520px}
+#title h1{font-size:clamp(46px,7cqw,86px);font-weight:normal;margin:0;letter-spacing:3px;text-shadow:0 4px 30px #000;color:#ece2cc}
 .subtitle{font-style:italic;color:var(--dim);font-size:18px;margin:4px 0 34px}
 .menubtns{display:flex;flex-direction:column;gap:8px;width:300px}.menubtns button{padding:11px 16px;font-size:16px;text-align:left}
 .credits{margin-top:24px}
-#newgame{position:absolute;inset:4vh 4vw;overflow:auto;padding:20px 26px}
+#newgame{position:absolute;inset:4cqh 4cqw;overflow:auto;padding:20px 26px}
 #newgame h2{font-weight:normal;margin:0 0 12px;font-size:28px}
 #newgame h3{font-weight:normal;color:var(--accent)}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -110,12 +111,12 @@ canvas.map{width:100%;border:1px solid var(--line);cursor:pointer;display:block}
 .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
 .rcard{display:flex;gap:10px;padding:8px;border:1px solid var(--line);cursor:pointer;background:rgba(0,0,0,.25);opacity:.7}
 .rcard.on{opacity:1;border-color:var(--accent);background:rgba(110,85,45,.3)}.rcard canvas{flex:none}
-#ending{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1000px,90vw);max-height:90vh;overflow:auto;padding:28px 34px}
+#ending{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1000px,90cqw);max-height:90cqh;overflow:auto;padding:28px 34px}
 #ending h1{font-weight:normal;font-size:52px;margin:0}
 .epi p{line-height:1.6;font-size:16px}
 .howto p{line-height:1.5}
 ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-thumb{background:#5a5040}
-@media (max-width:900px){#party{max-width:100%;bottom:60px}.card{width:200px}#res{max-width:200px}.night,.cols4{grid-template-columns:1fr}#dayinfo{font-size:12px}}
+@container vp (max-width:900px){#party{max-width:100%;bottom:60px}.card{width:200px}#res{max-width:200px}.night,.cols4{grid-template-columns:1fr}#dayinfo{font-size:12px}}
 
 #clockw{display:flex;flex-direction:column;align-items:center;gap:2px}
 #daybar{position:relative;width:170px;height:13px;background:rgba(0,0,0,.45);border:1px solid var(--line);border-radius:7px;overflow:hidden}
@@ -168,7 +169,7 @@ canvas.map{width:100%;border:1px solid var(--line);cursor:pointer;display:block}
 .skb i.part{background:linear-gradient(90deg,#8a7040 var(--p),rgba(0,0,0,.45) var(--p))}
 .cchip{display:inline-block;font-size:10.5px;padding:0 5px;margin:1px 3px 0 0;border-radius:7px;border:1px solid #8a4a3a;color:#f0b8a0;background:rgba(140,50,30,.25)}
 .cchip.mid{border-color:#8a7a4a;color:#e8d8a0;background:rgba(140,120,40,.2)}.cchip.good{border-color:#6a8a4a;color:#c8e8a0;background:rgba(80,130,40,.2)}
-@media (max-width:1100px){.sheet2{grid-template-columns:1fr 1fr}}
+@container vp (max-width:1100px){.sheet2{grid-template-columns:1fr 1fr}}
 
 /* ===== loop 3: icon-first UI ===== */
 .ico{width:1.3em;height:1.3em;vertical-align:-.3em;flex:none;filter:drop-shadow(0 0 .6px rgba(245,232,205,.9)) drop-shadow(0 1px 1px rgba(0,0,0,.5))}
@@ -290,13 +291,13 @@ details.more>div{padding:4px 0 2px}
 .rb2{display:inline-flex;flex-direction:column;align-items:center;gap:1px;padding:4px 7px;min-width:58px;border-radius:8px}.rb2 .ico{width:22px;height:22px;margin:0}.rb2 span{font-size:11px}
 .lchip{display:inline-flex;align-items:center;gap:3px}.lchip .ico{width:16px;height:16px}.lchip.bad{border-color:#8a4a3a;color:#f0b8a0}
 .gk .ico{width:16px;height:16px}#goals .gk{width:18px}#goals .gi{align-items:center}#goals .gi.done{text-decoration:none}#goals .gi.done span:last-child{text-decoration:line-through}
-@media (max-width:1100px){.sheet3{grid-template-columns:1fr 1fr}}
+@container vp (max-width:1100px){.sheet3{grid-template-columns:1fr 1fr}}
 .wish .mb{display:block;height:6px;margin-top:4px}.wish>span{min-width:0}
 
 .ctile .fprev{background:radial-gradient(ellipse at 50% 70%,rgba(255,235,200,.22),transparent 72%);filter:brightness(1.7) contrast(1.05)}
 .cti em{right:-6px;top:-2px}
 .gainpop .ico{width:18px;height:18px}
-@media (max-width:1150px){#dayinfo .dt{display:none}.card{width:178px}.card .portrait{width:44px;height:44px}.ctask{display:none}#party{max-width:calc(100% - 300px)}#res{max-width:260px}}
+@container vp (max-width:1150px){#dayinfo .dt{display:none}.card{width:178px}.card .portrait{width:44px;height:44px}.ctask{display:none}#party{max-width:calc(100% - 300px)}#res{max-width:260px}}
 
 #tip{position:fixed;z-index:60;pointer-events:none;max-width:300px;padding:6px 10px;border-radius:7px;background:rgba(18,16,13,.97);border:1px solid rgba(216,184,120,.45);color:#efe4cc;font-size:12.5px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.6);display:none}
 .fcw{display:inline-flex;gap:4px}.fcst{display:inline-flex;gap:3px}
@@ -304,7 +305,7 @@ details.more>div{padding:4px 0 2px}
 .lchip.mid{border-color:#8a7a4a;color:#e8d8a0}
 .nightwx{margin:-4px 0 10px}
 .card .portrait{cursor:zoom-in}
-@media (max-width:1250px){.fcst .dchip:not(:first-child){display:none}}
+@container vp (max-width:1250px){.fcst .dchip:not(:first-child){display:none}}
 
 /* crafting overhaul */
 #tip{max-width:340px}#tip b{color:#f4e2b4}
@@ -319,7 +320,7 @@ details.more>div{padding:4px 0 2px}
 .cc.tool.miss{border-color:#c06a4a;background:rgba(140,50,30,.3)}.cc.tool.miss .ico{filter:grayscale(.7) brightness(.8)}
 .ccs{display:flex;flex-wrap:wrap;justify-content:center;gap:2px}
 .craft2 .whohdr{margin-bottom:4px}
-@media (min-width:1151px){#res{max-width:380px}#party{max-width:calc(100% - 410px)}}
+@container vp (min-width:1151px){#res{max-width:380px}#party{max-width:calc(100% - 410px)}}
 
 #tip .tfo{color:#9fb6c4}
 
@@ -338,7 +339,7 @@ button.mini,button.mini:hover{background:none;box-shadow:none;border:none}
 #clock{text-shadow:0 0 12px rgba(240,210,150,.25)}
 .card{border-radius:6px;background:linear-gradient(180deg,rgba(32,28,24,.93),rgba(18,16,14,.94));box-shadow:inset 0 1px 0 rgba(255,236,200,.07),0 6px 18px rgba(0,0,0,.55)}
 .card.sel{box-shadow:0 0 0 1px var(--accent),0 0 22px rgba(216,184,120,.28),0 6px 24px rgba(0,0,0,.5)}
-.overlay{background:radial-gradient(ellipse at 50% 45%,rgba(8,7,6,.5),rgba(3,3,3,.82));backdrop-filter:blur(3px) saturate(.8)}
+.overlay{background:radial-gradient(ellipse at 50% 45%,rgba(8,7,6,.5),rgba(3,3,3,.82));-webkit-backdrop-filter:blur(3px) saturate(.8);backdrop-filter:blur(3px) saturate(.8)}
 .modal{border-radius:7px;background:linear-gradient(180deg,rgba(36,31,26,.98),rgba(22,19,16,.98));border:1px solid rgba(226,208,170,.26);box-shadow:inset 0 1px 0 rgba(255,236,200,.09),0 24px 70px rgba(0,0,0,.75);animation:mrise .28s cubic-bezier(.2,.8,.3,1)}
 @keyframes mrise{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
 .modal h2{position:relative;border-bottom:1px solid rgba(226,208,170,.18);letter-spacing:.8px;color:#f0e6cf}
@@ -348,12 +349,12 @@ button.mini,button.mini:hover{background:none;box-shadow:none;border:none}
 ::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-track{background:rgba(0,0,0,.25);border-radius:5px}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#75664c,#4c4233);border-radius:5px;border:1px solid rgba(0,0,0,.4)}
 *{scrollbar-width:thin;scrollbar-color:#6a5c46 rgba(0,0,0,.25)}
 /* title */
-#title{left:clamp(24px,7vw,120px);top:50%;transform:translateY(-54%);max-width:560px}
-#title h1{font-size:clamp(46px,6.6vw,92px);line-height:1.02;letter-spacing:.06em;font-variant:small-caps;color:#f1e7d0;text-shadow:0 2px 0 rgba(0,0,0,.55),0 8px 40px rgba(0,0,0,.9),0 0 60px rgba(255,190,110,.14);animation:trise 1.2s cubic-bezier(.2,.7,.2,1) both}
+#title{left:clamp(24px,7cqw,120px);top:50%;transform:translateY(-54%);max-width:560px}
+#title h1{font-size:clamp(46px,6.6cqw,92px);line-height:1.02;letter-spacing:.06em;font-variant:small-caps;color:#f1e7d0;text-shadow:0 2px 0 rgba(0,0,0,.55),0 8px 40px rgba(0,0,0,.9),0 0 60px rgba(255,190,110,.14);animation:trise 1.2s cubic-bezier(.2,.7,.2,1) both}
 #title .subtitle{position:relative;font-size:18px;color:#c9bda2;margin:14px 0 38px;padding-top:16px;animation:trise 1.2s .25s cubic-bezier(.2,.7,.2,1) both;text-shadow:0 2px 12px #000}
 #title .subtitle:before{content:'';position:absolute;left:0;top:0;width:150px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(216,184,120,0))}
 .menubtns{width:320px;gap:9px}
-.menubtns button{position:relative;padding:12px 18px 12px 22px;font-size:17px;letter-spacing:.4px;background:linear-gradient(90deg,rgba(40,34,28,.86),rgba(30,26,22,.5));border:1px solid rgba(226,208,170,.2);backdrop-filter:blur(3px);animation:trise .8s cubic-bezier(.2,.7,.2,1) both;overflow:hidden}
+.menubtns button{position:relative;padding:12px 18px 12px 22px;font-size:17px;letter-spacing:.4px;background:linear-gradient(90deg,rgba(40,34,28,.86),rgba(30,26,22,.5));border:1px solid rgba(226,208,170,.2);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:trise .8s cubic-bezier(.2,.7,.2,1) both;overflow:hidden}
 .menubtns button:before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold);opacity:.35;transition:opacity .2s,width .2s}
 .menubtns button:hover{background:linear-gradient(90deg,rgba(96,76,46,.9),rgba(50,42,32,.6));padding-left:28px;border-color:rgba(236,214,164,.55)}
 .menubtns button:hover:before{opacity:1;width:5px}
@@ -364,7 +365,7 @@ button.mini,button.mini:hover{background:none;box-shadow:none;border:none}
 #title .credits{margin-top:26px;animation:trise 1s 1s both;text-shadow:0 1px 6px #000}
 @keyframes trise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 /* new game */
-#newgame{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1240px,94vw);max-height:94vh;padding:22px 28px 20px;animation:nrise .35s cubic-bezier(.2,.8,.3,1)}
+#newgame{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1240px,94cqw);max-height:94cqh;padding:22px 28px 20px;animation:nrise .35s cubic-bezier(.2,.8,.3,1)}
 @keyframes nrise{from{opacity:0;transform:translate(-50%,-48%)}to{opacity:1;transform:translate(-50%,-50%)}}
 #newgame h2{letter-spacing:.8px;color:#f0e6cf;border-bottom:1px solid rgba(226,208,170,.18);padding-bottom:10px}
 .mode{border-radius:5px;transition:border-color .2s,background .2s,box-shadow .2s}.mode:hover{border-color:rgba(236,214,164,.45)}
@@ -373,7 +374,7 @@ button.mini,button.mini:hover{background:none;box-shadow:none;border:none}
 .rcard.on{box-shadow:0 0 18px rgba(216,184,120,.16),inset 0 1px 0 rgba(255,236,200,.1)}
 .rcard canvas{border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.6);flex:none}
 
-@media (max-width:1250px){#title{max-width:36vw}#title h1{font-size:clamp(34px,5.4vw,70px)}.menubtns{width:min(320px,34vw)}.menubtns button{font-size:15px;padding:10px 14px 10px 18px}}
+@container vp (max-width:1250px){#title{max-width:36cqw}#title h1{font-size:clamp(34px,5.4cqw,70px)}.menubtns{width:min(320px,34cqw)}.menubtns button{font-size:15px;padding:10px 14px 10px 18px}}
 
 /* ---------- life: auto switch, the street, voices ---------- */
 #autob{margin-left:8px;padding:3px 10px 3px 5px;gap:4px;min-width:0}
@@ -412,29 +413,122 @@ button.mini,button.mini:hover{background:none;box-shadow:none;border:none}
 .ci.mid{border-color:#b98a3c;background:rgba(160,110,30,.2)}
 .ci.good{border-color:#6a8a4a;background:rgba(80,120,50,.22)}
 .ci.more{font-size:12px;color:#d8cdb4;letter-spacing:-.3px}
-@media (max-width:1150px){.card{width:174px}.ctask{display:none}.mtr .ico{width:16px;height:16px}.ci{width:24px;height:24px}.ci .ico{width:18px;height:18px}}
-@media (max-width:760px){.card{width:168px}.card .portrait{width:38px;height:38px}}
+@container vp (max-width:1150px){.card{width:174px}.ctask{display:none}.mtr .ico{width:16px;height:16px}.ci{width:24px;height:24px}.ci .ico{width:18px;height:18px}}
+@container vp (max-width:760px){.card{width:168px}.card .portrait{width:38px;height:38px}}
 
 /* install button, moving saves */
 #installb{opacity:.92}
 #installb:before{background:#8fb0c4}
 .settings .msbtn{margin-top:6px}
-.movesave{display:flex;flex-direction:column;gap:7px;min-width:min(520px,80vw)}
+.movesave{display:flex;flex-direction:column;gap:7px;min-width:min(520px,80cqw)}
 .movesave h3{margin:8px 0 2px}
 .movesave button{text-align:left}
 .movesave textarea{width:100%;box-sizing:border-box;background:rgba(0,0,0,.4);color:#d8cdb4;border:1px solid var(--line);border-radius:6px;padding:8px;font:12px/1.35 ui-monospace,Menlo,Consolas,monospace;resize:vertical;word-break:break-all}
 .movesave .msrow{display:flex;gap:7px;flex-wrap:wrap}
 .movesave .msmsg{min-height:2.6em}
 
-@media (max-width:1500px){#autob span{display:none}#autob{padding:3px 6px;margin-left:4px}}
-@media (max-width:1500px){#top{gap:10px}#top .ib:not(.warn) span{display:none}#top .ib:not(.warn){padding:4px 7px}}
+@container vp (max-width:1500px){#autob span{display:none}#autob{padding:3px 6px;margin-left:4px}}
+@container vp (max-width:1500px){#top{gap:10px}#top .ib:not(.warn) span{display:none}#top .ib:not(.warn){padding:4px 7px}}
+
+/* ---------- any screen: the page scales as one piece (see fit.js); breakpoints above follow the scaled size ---------- */
+html{height:100%;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{position:fixed;left:0;top:0;width:100%;height:100%;transform-origin:0 0;container:vp/size;overscroll-behavior:none;touch-action:pan-x pan-y;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none}
+canvas#game{touch-action:none}
+textarea,input[type=text]{-webkit-user-select:text;user-select:text;touch-action:auto}
+#ctx{max-height:calc(100cqh - 58px);overflow:auto}
+#rotate{position:fixed;inset:0;z-index:200;background:#0c0a09;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center;padding:60px;color:#c9bda2}
+#rotate b{font-size:64px;font-weight:normal;color:#f1e7d0;letter-spacing:.02em}#rotate span{font-size:40px}
+#rotate .rot svg{width:260px;height:260px;color:var(--gold);animation:rotnudge 2.4s ease-in-out infinite}
+@keyframes rotnudge{0%,100%{transform:rotate(0)}50%{transform:rotate(-12deg)}}
+.fullb.on{box-shadow:inset 0 0 0 1px var(--gold)}
+.touchhow{display:flex;flex-direction:column;gap:4px;margin:0 0 12px;padding:10px 12px;border-radius:7px;background:rgba(216,184,120,.08);border:1px solid rgba(216,184,120,.25);font-size:14px;line-height:1.4}
+.touchhow b{color:var(--gold);font-weight:normal;letter-spacing:.4px}
+/* fingers need bigger targets than a mouse pointer */
+body.touch #top .ib,body.touch #speed .sp{min-width:max(42px,calc(25px / var(--fk,1)));min-height:max(38px,calc(25px / var(--fk,1)));justify-content:center}
+body.touch .ctxi{min-height:calc(26px / var(--fk,1))}
+body.touch #topbtns{gap:7px}body.touch #speed{gap:5px}
+body.touch .ctxi{padding-top:11px;padding-bottom:11px}
+body.touch .mbtns button,body.touch .menubtns button{min-height:44px}
+body.touch #tip{font-size:14.5px;max-width:380px;padding:9px 12px}
+body.touch *{scrollbar-width:auto}
+/* short screens (phones on their side, small embeds): keep the first-steps list out of the way of the people cards */
+body.lowh #goals{max-height:calc(100cqh - 200px);overflow:auto}
+@container vp (max-width:1620px){#top{gap:8px;padding:6px 9px}#daybar{width:132px}.dchip small{display:none}#dayinfo{gap:4px}.dchip{padding:1px 6px 1px 4px}}
+@container vp (max-width:1400px){#dayinfo .dt{display:none}}
+@container vp (max-width:1250px){body.touch #top .ib.warn span{display:none}body.touch #topbtns{gap:5px}}
+body.lowh .card{width:178px}body.lowh .ctask{display:none}
+body.lowh #party,body.touch #party{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-top:4px}
+body.lowh #party>*,body.touch #party>*{flex:0 0 auto}
+
+/* ---------- daily challenge and feedback ---------- */
+.menubtns{display:grid;grid-template-columns:1fr 1fr}.menubtns button{grid-column:1/-1}.menubtns button.half{grid-column:auto;font-size:15px;padding:10px 12px 10px 18px}
+.menubtns button:nth-child(n+6){animation-delay:.85s}
+#dailyb{display:flex;flex-direction:column;gap:2px;align-items:flex-start}#dailyb small{font-size:12px;color:#c9b68a;letter-spacing:.2px}
+#title .ver{opacity:.8}
+body.lowh #title .subtitle{margin:8px 0 18px;padding-top:10px}body.lowh .menubtns{gap:6px}body.lowh .menubtns button{padding-top:8px;padding-bottom:8px}body.lowh #title .credits{margin-top:12px}
+.dailym .modal{max-width:760px}
+.dailyp{display:flex;flex-direction:column;gap:10px}
+.dhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ddate{display:flex;align-items:center;gap:6px;font-size:19px;color:#f0e6cf}.ddate .ico{width:24px;height:24px}.ddate b{font-weight:normal}
+.dleft{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:normal}
+.dlead{margin:0;font-size:14.5px;line-height:1.5;color:#d8ccb4}
+.dwho{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.dper{display:flex;gap:9px;padding:7px;border:1px solid var(--line);border-radius:5px;background:rgba(0,0,0,.25)}.dper canvas{flex:none;width:50px;height:64px;border-radius:4px}
+.dper .small{line-height:1.3}
+.dfacts,.dpast{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.drec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 11px;border-radius:6px;background:rgba(216,184,120,.08);border:1px solid rgba(216,184,120,.25);font-size:14.5px}
+.drec .ico{width:18px;height:18px;vertical-align:-3px}.drec b{color:#f4e2b4;font-weight:normal}
+.dend{margin:16px 0 6px;padding:14px 18px;border-radius:7px;background:rgba(216,184,120,.07);border:1px solid rgba(216,184,120,.3);display:flex;flex-direction:column;gap:6px}
+.dendh{display:flex;align-items:center;gap:7px;color:var(--gold);letter-spacing:.5px}.dendh .ico{width:22px;height:22px}
+.dendn{display:flex;align-items:baseline;gap:10px}.dendn b{font-size:54px;font-weight:normal;color:#f4e8cc;line-height:1}.dendn span{font-size:18px;color:#c9bda2}
+.dendb{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.dly{padding:1px 4px!important}.pdaily{display:flex;align-items:center;gap:6px;margin-bottom:4px}.pdaily .ico{width:18px;height:18px;flex:none}
+.fbmodal .modal{max-width:620px}
+.fbp{display:flex;flex-direction:column;gap:9px}.fblead{margin:0;font-size:14.5px;line-height:1.5;color:#d8ccb4}
+.fbmood{display:flex;gap:6px;flex-wrap:wrap}.fbmood .fbm{padding:6px 14px;border-radius:16px}
+.fbtext{width:100%;box-sizing:border-box;background:rgba(0,0,0,.4);color:#e6dcc6;border:1px solid var(--line);border-radius:6px;padding:9px 10px;font:15px/1.45 inherit;font-family:inherit;resize:vertical;min-height:90px}
+.fbtext:focus{outline:1px solid rgba(216,184,120,.6)}
+.fbtech{display:flex;align-items:center;gap:6px;color:#b8ad96}
+.fbrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+a.btn{display:inline-flex;align-items:center;text-decoration:none;font-size:14px;color:#fff3d8;border-radius:4px;padding:7px 14px;cursor:pointer;background:linear-gradient(180deg,#8d6c3c,#5e4625);border:1px solid #c59c5c;box-shadow:inset 0 1px 0 rgba(255,240,210,.1),0 1px 2px rgba(0,0,0,.5);text-shadow:0 1px 1px rgba(0,0,0,.6)}
+a.btn:hover{background:linear-gradient(180deg,#a8824a,#70542d)}
+.fbmsg{min-height:2.6em;line-height:1.35}
+.pmenu .fbopen{margin-top:8px}
+#ending .mbtns{display:flex;gap:8px;flex-wrap:wrap}
+body.touch a.btn,body.touch .fbrow button{min-height:44px}
+.nostore{margin-top:8px;color:#f0b8a0;max-width:420px;line-height:1.4}
+@container vp (max-width:1250px){body.touch #topbtns .ib:is([title^="How to play"],[data-tip^="How to play"]){display:none}}
+body.tiny #daybar{width:98px}body.tiny #top{gap:5px;padding:6px 6px}body.tiny.touch #topbtns{gap:3px}body.tiny.touch #speed{gap:3px}body.tiny #autob{margin-left:0}body.tiny #dayinfo{gap:3px}body.tiny .dchip{padding:1px 4px 1px 3px}
+.dailyhow{margin-top:12px}.dailyhow .ico{width:18px;height:18px;vertical-align:-3px}
 </style>
 </head>
 <body>
 <canvas id="game"></canvas>
 <div id="ui"></div>
-<script>// ===== util.js =====
+<script>const RELEASE = {"version":"1.0","page":"https://vvk93.github.io/under-the-ash/","itchSlug":"under-the-ash","feedbackForm":"","feedbackField":"","issues":"https://github.com/vvk93/under-the-ash/issues/new"};
+// ===== util.js =====
 'use strict';
+// ---------- browser gaps ----------
+// Some browsers refuse storage to a game embedded in another site's page (or in private mode). Then saves live in memory
+// for this visit, and the title screen says so.
+(() => {
+  let ok = false; try { const k = '__uta_probe'; window.localStorage.setItem(k, '1'); window.localStorage.removeItem(k); ok = true; } catch (e) {}
+  if (ok) return; const m = {};
+  const shim = { getItem: k => Object.prototype.hasOwnProperty.call(m, k) ? m[k] : null, setItem: (k, v) => { m[k] = String(v); }, removeItem: k => { delete m[k]; }, key: i => Object.keys(m)[i] || null, clear: () => { for (const k in m) delete m[k]; }, get length() { return Object.keys(m).length; } };
+  try { Object.defineProperty(window, 'localStorage', { value: shim, configurable: true, writable: true }); } catch (e) {}
+  window.__utaNoStore = true;
+})();
+// the last few errors, for the technical line of a feedback note and for automated checks
+window.__utaErrs = [];
+(() => {
+  const add = m => { try { const s = String(m).slice(0, 300); const L = window.__utaErrs; if (L.length < 30 && L[L.length - 1] !== s) L.push(s); } catch (e) {} };
+  window.addEventListener('error', e => add((e && e.message || 'error') + (e && e.filename ? ' @' + String(e.filename).split('/').pop() + ':' + e.lineno : '')));
+  window.addEventListener('unhandledrejection', e => add('rejection: ' + (e && e.reason && (e.reason.message || e.reason))));
+  const ce = console.error; console.error = function () { add(Array.prototype.map.call(arguments, x => x && x.stack ? x.stack.split('\n').slice(0, 3).join(' | ') : x).join(' ')); return ce.apply(console, arguments); };
+})();
+if (typeof CanvasRenderingContext2D !== 'undefined' && !CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) {
+  r = Math.min(Array.isArray(r) ? r[0] || 0 : r || 0, Math.abs(w) / 2, Math.abs(h) / 2); this.moveTo(x + r, y); this.arcTo(x + w, y, x + w, y + h, r); this.arcTo(x + w, y + h, x, y + h, r); this.arcTo(x, y + h, x, y, r); this.arcTo(x, y, x + w, y, r); this.closePath();
+};
 // ---------- small helpers ----------
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -1768,7 +1862,7 @@ const Audio = (() => {
   const safe = fn => function () { if (!ctx) return; try { return fn.apply(null, arguments); } catch (e) {} };
   Object.assign(A, {
     init() {
-      if (ctx) { if (live && ctx.state === 'suspended' && !document.hidden) ctx.resume(); return; }
+      if (ctx) { if (live && ctx.state !== 'running' && ctx.state !== 'closed' && !document.hidden) { try { const p = ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} } return; }   // 'interrupted' is Safari's word for suspended
       try { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; boot(new AC({ latencyHint: 'interactive' })); } catch (e) { ctx = A.ctx = null; }
     },
     update(dt) {
@@ -3801,12 +3895,13 @@ function makeSurvivor(c) {
   };
 }
 
-function newGame(mode, group) {
-  OBJID = 1;
-  const seed = (Math.random() * 1e9) | 0; RNG = makeRng(seed);
+// opt (the daily challenge): { seed, season, seasonDay, extra, daily } makes the start the same for everyone who uses it
+function newGame(mode, group, opt) {
+  OBJID = 1; opt = opt || {}; const fixed = opt.seed != null;
+  const seed = fixed ? opt.seed : (Math.random() * 1e9) | 0; RNG = makeRng(seed);
   S = {
     v: 4, mode, seed, day: 1, time: 8 * 60, speed: 1, inv: { water: 3, rawfood: 3, canned: 1, veg: 1, wood: 2, scrap: 3, parts: 2, nails: 2, cloth: 1, book: 1 },
-    survivors: [], shelter: makeShelter(), locs: {}, phase: 'fighting', phaseLeft: 6, season: mode === 'unlimited' ? 0 : 2, seasonDay: 5, weather: { rain: false, temp: 8, snow: false },
+    survivors: [], shelter: makeShelter(), locs: {}, phase: 'fighting', phaseLeft: 6, season: opt.season != null ? opt.season : mode === 'unlimited' ? 0 : 2, seasonDay: opt.seasonDay || 5, weather: { rain: false, temp: 8, snow: false },
     ceasefire: mode === 'classic' ? rint(30, 38) : 0, log: [], stats: { scavenged: 0, raids: 0, repelled: 0, killed: 0, innocents: 0, helped: 0, crafted: 0, meals: 0, dead: 0, left: 0, joined: 0 },
     stolenFrom: 0, threat: 0, nextVisit: 0, pending: [], dayEvents: [], winterDay: 15, year: 1, lastTrader: -9, flags: {}, hints: {},
     bulletin: [],
@@ -3815,7 +3910,9 @@ function newGame(mode, group) {
   S.survivors = used.map((c, i) => { const s = makeSurvivor(c); s.x = 220 + i * 70; return s; });
   for (const a of S.survivors) for (const b of S.survivors) if (a !== b) a.rel[b.cid] = rint(10, 35);
   for (const s of S.survivors) assignGoal(s);
-  for (const L of LOCATIONS) S.locs[L.id] = { known: L.unlock <= 1, visited: 0, seed: (Math.random() * 1e9) | 0, layout: null, lastLoot: 0 };
+  for (const L of LOCATIONS) S.locs[L.id] = { known: L.unlock <= 1, visited: 0, seed: fixed ? RNG.int(1, 999999999) : (Math.random() * 1e9) | 0, layout: null, lastLoot: 0 };
+  if (opt.extra) for (const k in opt.extra) if (ITEMS[k]) S.inv[k] = (S.inv[k] || 0) + opt.extra[k];
+  if (opt.daily) S.daily = opt.daily;
   S.weather.temp = SEASONS[S.season].temp;
   S.log.push({ d: 1, t: 'The siege enters its third year. You found an abandoned house that still has walls.' });
   return S;
@@ -3839,7 +3936,7 @@ const Save = {
   },
   save(slot) {
     if (!S) return false;
-    const data = { meta: { mode: S.mode, day: S.day, alive: S.survivors.filter(s => s.alive).map(s => s.first).join(', '), when: new Date().toLocaleString(), season: SEASONS[S.season].n }, S, OBJID, rng: RNG.state() };
+    const data = { meta: { mode: S.mode, daily: S.daily ? S.daily.id : undefined, day: S.day, alive: S.survivors.filter(s => s.alive).map(s => s.first).join(', '), when: new Date().toLocaleString(), season: SEASONS[S.season].n }, S, OBJID, rng: RNG.state() };
     try { localStorage.setItem(this.key + slot, JSON.stringify(data, (k, v) => (k === 'path' || k === 'bubble' || k === 'task' && v && v.transient) ? undefined : v)); return true; } catch (e) { return false; }
   },
   load(slot) {
@@ -5670,7 +5767,7 @@ const UI = {
     }
     if (!items.length) box.append(el('div', { class: 'dim small' }, 'Nothing to do here.'));
     document.body.append(box);
-    const r = box.getBoundingClientRect(); box.style.left = clamp(this.mx + 12, 4, innerWidth - r.width - 4) + 'px'; box.style.top = clamp(this.my - 10, 50, innerHeight - r.height - 4) + 'px';
+    Fit.place(box, this.mx, this.my);
   },
   ctxObject(o) {
     let s = Game.sel;
@@ -6042,7 +6139,7 @@ function chipsCost(cost, have) { return Object.entries(cost).map(([k, n]) => `<s
     if (s.vice && s.viceNeed > 20) cs.push([s.vice === 'smoker' ? 'cigs' : 'coffee', 'mid', 'Craving', s.vice === 'smoker' ? 'Wants a cigarette.' : 'Wants coffee.']);
     for (const k in (s.cond || {})) if (CONDS[k]) cs.push([k, CONDS[k].c, CONDS[k].n, CONDS[k].d]);
     cs.sort((a, b) => sev[a[1]] - sev[b[1]]);
-    const cc = c.querySelector('.cconds'); const slots = Math.max(3, Math.floor(((c.clientWidth || 212) - 13) / (innerWidth <= 1150 ? 27 : 29)));
+    const cc = c.querySelector('.cconds'); const slots = Math.max(3, Math.floor(((c.clientWidth || 212) - 13) / (Fit.w <= 1150 ? 27 : 29)));
     const shown = cs.length > slots ? cs.slice(0, slots - 1) : cs, rest = cs.slice(shown.length);
     let ch = shown.map(x => `<span class="ci ${x[1]}" title="<b>${x[2]}</b><br>${x[3]}">${ico(x[0], 'nt')}</span>`).join('');
     if (rest.length) ch += `<span class="ci more" title="${rest.map(x => `<b>${x[2]}</b>: ${x[3]}`).join('<br>')}">+${rest.length}</span>`;
@@ -6119,7 +6216,7 @@ function chipsCost(cost, have) { return Object.entries(cost).map(([k, n]) => `<s
     }
     if (!items.length) box.append(el('div', { class: 'dim small' }, 'Nothing to do here.'));
     document.body.append(box);
-    const r = box.getBoundingClientRect(); box.style.left = clamp(this.mx + 12, 4, innerWidth - r.width - 4) + 'px'; box.style.top = clamp(this.my - 10, 50, innerHeight - r.height - 4) + 'px';
+    Fit.place(box, this.mx, this.my);
   };
   UI.ctxObject = function (o) {
     let s = Game.sel;
@@ -6253,18 +6350,36 @@ function icoTip(name) { if (ICON_TIP[name]) return ICON_TIP[name]; if (typeof IT
 (() => {
   let tip = null, cur = null;
   const find = (t) => { if (!t || !t.closest) return null; for (let e = t; e && e !== document.body; e = e.parentElement) { if (e.getAttribute && ((e.getAttribute('title') || '').trim() || e.dataset.tip || e.dataset.itip)) return e; } return null; };
-  const show = (t, x, y) => {
+  const hide = () => { if (tip) tip.style.display = 'none'; cur = null; };
+  const show = (t, x, y, above) => {
     if (!tip) { tip = el('div', { id: 'tip' }); document.body.append(tip); }
     if (t.hasAttribute('title')) { t.dataset.tip = t.getAttribute('title'); t.removeAttribute('title'); }
     const txt = t.dataset.tip || t.dataset.itip;
     if (!txt) t.removeAttribute('title'); if (!txt) { tip.style.display = 'none'; return; }
     if (tip._t !== txt) { tip.innerHTML = txt; tip._t = txt; }
-    tip.style.display = 'block'; const r = tip.getBoundingClientRect();
-    tip.style.left = clamp(x + 14, 4, innerWidth - r.width - 4) + 'px'; tip.style.top = (y + 18 + r.height > innerHeight ? y - r.height - 10 : y + 18) + 'px';
+    tip.style.display = 'block'; const k = Fit.k, w = tip.offsetWidth, h = tip.offsetHeight; x /= k; y /= k;
+    tip.style.left = clamp(above ? x - w / 2 : x + 14, 4, Math.max(4, Fit.w - w - 4)) + 'px'; tip.style.top = Math.max(4, above ? (y - h - 30 < 4 ? y + 34 : y - h - 30) : (y + 18 + h > Fit.h ? y - h - 10 : y + 18)) + 'px';
   };
-  document.addEventListener('mousemove', e => { const t = find(e.target); if (!t) { if (tip) tip.style.display = 'none'; cur = null; return; } cur = t; show(t, e.clientX, e.clientY); }, true);
-  document.addEventListener('mousedown', () => { if (tip) tip.style.display = 'none'; }, true);
-  document.addEventListener('keydown', () => { if (tip) tip.style.display = 'none'; }, true);
+  // mouse: tips follow the pointer. Touch: a tap on a plain icon or a long press on a button shows the tip for a moment.
+  let press = 0, gone = 0, px = 0, py = 0;
+  const eat = e => { e.stopPropagation(); e.preventDefault(); };
+  document.addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') { if (press && Math.hypot(e.clientX - px, e.clientY - py) > 12) { clearTimeout(press); press = 0; } return; }
+    const t = find(e.target); if (!t) { hide(); return; } cur = t; show(t, e.clientX, e.clientY);
+  }, true);
+  document.addEventListener('pointerdown', e => {
+    clearTimeout(press); press = 0; clearTimeout(gone); hide(); if (e.pointerType === 'mouse') return;
+    const t = find(e.target); if (!t) return; px = e.clientX; py = e.clientY;
+    let act = false; try { act = getComputedStyle(e.target).cursor === 'pointer' || !!e.target.closest('button,a,input,select,textarea,summary'); } catch (er) {}
+    if (!act) { cur = t; show(t, px, py, true); gone = setTimeout(hide, 3200); return; }
+    press = setTimeout(() => {
+      press = 0; if (!t.isConnected) return; cur = t; show(t, px, py, true); gone = setTimeout(hide, 3200);
+      document.addEventListener('click', eat, true); const off = () => setTimeout(() => document.removeEventListener('click', eat, true), 350); addEventListener('pointerup', off, { once: true }); addEventListener('pointercancel', off, { once: true });
+    }, 480);
+  }, true);
+  const lift = e => { if (e.pointerType !== 'mouse' && press) { clearTimeout(press); press = 0; } };
+  document.addEventListener('pointerup', lift, true); document.addEventListener('pointercancel', lift, true);
+  document.addEventListener('keydown', hide, true);
   setInterval(() => { if (tip && cur && !cur.isConnected) { tip.style.display = 'none'; cur = null; } }, 200);
 })();
 (() => {
@@ -7825,8 +7940,8 @@ const Game = {
   sel: null, paused: false, userPaused: false, dtReal: 0, noHints: false, keys: {}, menuT: 0,
   init() {
     this.cv = $('#game'); this.g = this.cv.getContext('2d'); this.darkCanvas = document.createElement('canvas');
-    const rs = () => { const dpr = Math.min(2, window.devicePixelRatio || 1); VW = innerWidth; VH = innerHeight; this.cv.width = VW * dpr; this.cv.height = VH * dpr; this.cv.style.width = VW + 'px'; this.cv.style.height = VH + 'px'; this.g.setTransform(dpr, 0, 0, dpr, 0, 0); this.dpr = dpr; if (S && S.scene === 'shelter') Cam.tz = clamp(Cam.tz, this.minZ(), 2.2); };
-    addEventListener('resize', rs); rs();
+    const rs = () => { Fit.apply(); const dpr = Math.min(2, window.devicePixelRatio || 1); VW = Math.max(1, innerWidth); VH = Math.max(1, innerHeight); this.cv.width = VW * dpr; this.cv.height = VH * dpr; this.cv.style.width = Fit.w + 'px'; this.cv.style.height = Fit.h + 'px'; this.g.setTransform(dpr, 0, 0, dpr, 0, 0); this.dpr = dpr; if (S && S.scene === 'shelter') Cam.tz = clamp(Cam.tz, this.minZ(), 2.2); };
+    addEventListener('resize', rs); addEventListener('orientationchange', () => setTimeout(rs, 250)); this.resize = rs; rs();
     try { const v = localStorage.getItem('uta_vol'); if (v != null) Audio.vol = +v; Audio.musicOn = localStorage.getItem('uta_mus') !== '0'; } catch (e) {}
     this.input();
     this.toMenu();
@@ -7869,12 +7984,12 @@ const Game = {
     r.append(el('div', { id: 'title' },
       el('h1', null, 'Under the Ash'), el('div', { class: 'subtitle' }, 'In war, not everyone is a soldier.'),
       el('div', { class: 'menubtns' },
-        latest ? el('button', { class: 'primary', onclick: () => this.loadSlot(latest.slot) }, `Continue (Day ${latest.day}, ${latest.mode === 'unlimited' ? 'Unlimited Survival' : 'Story'})`) : null,
+        latest ? el('button', { class: 'primary', onclick: () => this.loadSlot(latest.slot) }, `Continue (Day ${latest.day}, ${latest.daily ? 'Daily challenge' : latest.mode === 'unlimited' ? 'Unlimited Survival' : 'Story'})`) : null,
         el('button', { class: latest ? '' : 'primary', onclick: () => this.newGameScreen() }, 'New game'),
         el('button', { onclick: () => this.loadScreen() }, 'Load game'),
         el('button', { onclick: () => UI.howTo() }, 'How to play'),
         el('button', { onclick: () => UI.modal('Settings', UI.settingsRow(), [{ label: 'Close' }]) }, 'Settings')),
-      el('div', { class: 'credits dim small' }, 'An original game of civilian survival. Click anywhere to enable sound.')));
+      el('div', { class: 'credits dim small' }, 'An original game of civilian survival. ' + (Fit.touch ? 'Tap' : 'Click') + ' anywhere to enable sound.')));
     if (S) S = null;
   },
   newGameScreen() {
@@ -7903,7 +8018,7 @@ const Game = {
   },
   loadScreen() {
     const body = el('div', { class: 'pmenu' });
-    for (const sl of Save.list()) body.append(el('button', { class: sl.empty ? 'dis' : '', onclick: () => { if (!sl.empty) { ov.close(); this.loadSlot(sl.slot); } } }, sl.empty ? `${sl.slot === 0 ? 'Autosave' : 'Slot ' + sl.slot}: empty` : `${sl.slot === 0 ? 'Autosave' : 'Slot ' + sl.slot}: Day ${sl.day}, ${sl.mode === 'unlimited' ? 'Unlimited' : 'Story'}, ${sl.season} · ${sl.alive} · ${sl.when}`));
+    for (const sl of Save.list()) body.append(el('button', { class: sl.empty ? 'dis' : '', onclick: () => { if (!sl.empty) { ov.close(); this.loadSlot(sl.slot); } } }, sl.empty ? `${sl.slot === 0 ? 'Autosave' : 'Slot ' + sl.slot}: empty` : `${sl.slot === 0 ? 'Autosave' : 'Slot ' + sl.slot}: Day ${sl.day}, ${sl.daily ? 'Daily ' + sl.daily : sl.mode === 'unlimited' ? 'Unlimited' : 'Story'}, ${sl.season} · ${sl.alive} · ${sl.when}`));
     const ov = UI.modal('Load game', body, [{ label: 'Close' }]);
   },
   loadSlot(i) {
@@ -7912,11 +8027,11 @@ const Game = {
     S.scene = 'shelter'; this.sel = alive()[0] || null; this.userPaused = false; this.paused = false; Shelter.enter();
     UI.toast(`Loaded day ${S.day}.`, 'good');
   },
-  start(mode, group) {
-    Audio.init(); newGame(mode, group); S.time = 1440 + 8 * 60; S.scene = 'shelter'; this.sel = S.survivors[0]; this.userPaused = false; this.paused = false;
+  start(mode, group, opt) {
+    Audio.init(); newGame(mode, group, opt); S.time = 1440 + 8 * 60; S.scene = 'shelter'; this.sel = S.survivors[0]; this.userPaused = false; this.paused = false;
     Events.planDay(); Shelter.enter(); Save.save(0);
-    UI.modal(mode === 'unlimited' ? 'Unlimited Survival' : 'The siege of Varnow',
-      el('div', { class: 'evtext', html: `The city of Varnow has been under siege for two years. The army holds the bridges, the rebels hold the hills, and the people in between hold on to whatever they can.<br><br>${S.survivors.map(s => '<b>' + s.first + '</b>').join(', ').replace(/, ([^,]*)$/, ' and $1')} found an abandoned house on Ash Lane. It has walls, most of a roof, and a cellar full of junk. It will have to do.${mode === 'classic' ? '<br><br><i>Survive until the ceasefire.</i>' : '<br><br><i>There is no end. Survive as long as you can.</i>'}` }),
+    UI.modal(S.daily ? 'Daily challenge · ' + Daily.nice(S.daily.id) : mode === 'unlimited' ? 'Unlimited Survival' : 'The siege of Varnow',
+      el('div', { class: 'evtext', html: `The city of Varnow has been under siege for two years. The army holds the bridges, the rebels hold the hills, and the people in between hold on to whatever they can.<br><br>${S.survivors.map(s => '<b>' + s.first + '</b>').join(', ').replace(/, ([^,]*)$/, ' and $1')} found an abandoned house on Ash Lane. It has walls, most of a roof, and a cellar full of junk. It will have to do.${mode === 'classic' ? '<br><br><i>Survive until the ceasefire.</i>' : S.daily ? '<br><br><i>Everyone who plays today wakes up to this same morning: the same people, the same house, the same ruins and the same weather ahead. There is no end. How many days can you last?</i>' : '<br><br><i>There is no end. Survive as long as you can.</i>'}` }),
       [{ label: 'Begin', cls: 'primary' }], 'event');
   },
   nightfall() {
@@ -8002,26 +8117,58 @@ const Game = {
   input() {
     const cv = this.cv; let down = null, lastClick = 0, lastPos = [0, 0];
     cv.addEventListener('contextmenu', e => e.preventDefault());
-    cv.addEventListener('mousedown', e => { Audio.init(); down = { x: e.clientX, y: e.clientY, cx: Cam.tx, cy: Cam.ty, b: e.button, moved: false }; });
-    addEventListener('mousemove', e => {
+    // one path for mouse, pen and touch: drag pans the house, two fingers pinch to zoom, a tap is a click
+    const pts = new Map(); let pinch = null, hoverT = 0;
+    const hoverAt = (x, y) => {
+      if (!S) return; const [wx, wy] = s2w(x, y);
+      if (S.scene === 'shelter') { const s = Shelter.survAt(wx, wy); Shelter.hover = { s, o: s ? null : Shelter.objAt(wx, wy) }; cv.style.cursor = (Shelter.hover.s || Shelter.hover.o) ? 'pointer' : 'default'; }
+      if (S.scene === 'scav') { const n = Scav.npcAt(wx, wy); Scav.hover = { n, o: n ? null : Scav.objAt(wx, wy) }; cv.style.cursor = (Scav.hover.n || Scav.hover.o) ? 'pointer' : 'default'; }
+    };
+    const two = () => { const [p, q] = [...pts.values()]; return { d: Math.max(20, Math.hypot(p.x - q.x, p.y - q.y)), x: (p.x + q.x) / 2, y: (p.y + q.y) / 2 }; };
+    cv.addEventListener('pointerdown', e => {
+      Audio.init(); try { if (window.top !== window) window.focus(); } catch (er) {}
+      UI.mx = e.clientX; UI.my = e.clientY;
+      if (e.pointerType === 'mouse') { down = { x: e.clientX, y: e.clientY, cx: Cam.tx, cy: Cam.ty, b: e.button, moved: false }; return; }
+      Game.touch = true; pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); try { cv.setPointerCapture(e.pointerId); } catch (er) {}
+      if (pts.size === 1) { down = { x: e.clientX, y: e.clientY, cx: Cam.tx, cy: Cam.ty, b: 0, moved: false, id: e.pointerId, touch: true }; clearTimeout(hoverT); hoverAt(e.clientX, e.clientY); }
+      else if (pts.size === 2) { const m = two(); pinch = { d: m.d, z: Cam.tz, x: m.x, y: m.y, cx: Cam.tx, cy: Cam.ty }; if (down) down.moved = true; }
+    });
+    addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse') {
+        if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); UI.mx = e.clientX; UI.my = e.clientY;
+        if (pinch && pts.size >= 2 && S && (S.scene === 'shelter' || S.scene === 'scav')) {
+          const m = two(); Cam.tz = clamp(pinch.z * m.d / pinch.d, S.scene === 'shelter' ? this.minZ() : 0.6, 2.4);
+          if (S.scene === 'shelter') { Cam.tx = pinch.cx - (m.x - pinch.x) / Cam.z; Cam.ty = pinch.cy - (m.y - pinch.y) / Cam.z; }
+          return;
+        }
+        if (down && down.id === e.pointerId && !pinch) { const dx = e.clientX - down.x, dy = e.clientY - down.y; if (Math.hypot(dx, dy) > 10) { down.moved = true; Shelter.hover = null; Scav.hover = null; } if (down.moved && S && S.scene === 'shelter') { Cam.tx = down.cx - dx / Cam.z; Cam.ty = down.cy - dy / Cam.z; } }
+        return;
+      }
       UI.mx = e.clientX; UI.my = e.clientY;
       if (down && S && S.scene === 'shelter') { const dx = e.clientX - down.x, dy = e.clientY - down.y; if (Math.hypot(dx, dy) > 6) down.moved = true; if (down.moved) { Cam.tx = down.cx - dx / Cam.z; Cam.ty = down.cy - dy / Cam.z; } }
       if (!S || e.target !== cv) return;
-      const [wx, wy] = s2w(e.clientX, e.clientY);
-      if (S.scene === 'shelter') { const s = Shelter.survAt(wx, wy); Shelter.hover = { s, o: s ? null : Shelter.objAt(wx, wy) }; cv.style.cursor = (Shelter.hover.s || Shelter.hover.o) ? 'pointer' : 'default'; }
-      if (S.scene === 'scav') { const n = Scav.npcAt(wx, wy); Scav.hover = { n, o: n ? null : Scav.objAt(wx, wy) }; cv.style.cursor = (Scav.hover.n || Scav.hover.o) ? 'pointer' : 'default'; }
+      hoverAt(e.clientX, e.clientY);
     });
-    addEventListener('mouseup', e => {
-      if (!down) return; const d = down; down = null; if (d.moved || !S || e.target !== cv) return;
+    const release = e => {
+      let d = down;
+      if (e.pointerType !== 'mouse') {
+        if (!pts.has(e.pointerId)) return; pts.delete(e.pointerId); if (pts.size < 2) pinch = null;
+        if (pts.size === 1 && down) { const p = [...pts.values()][0]; down.x = p.x; down.y = p.y; down.cx = Cam.tx; down.cy = Cam.ty; down.id = [...pts.keys()][0]; }   // one finger left: go on panning from here
+        if (pts.size) return; down = null; clearTimeout(hoverT); hoverT = setTimeout(() => { Shelter.hover = null; Scav.hover = null; }, 900);
+        if (!d || e.type === 'pointercancel') return;
+      } else { if (!down) return; down = null; if (e.target !== cv) return; }
+      if (d.moved || !S) return;
       if (document.querySelector('.overlay')) return;
       const [wx, wy] = s2w(e.clientX, e.clientY); const now = performance.now();
-      const dbl = now - lastClick < 320 && Math.hypot(e.clientX - lastPos[0], e.clientY - lastPos[1]) < 20; lastClick = now; lastPos = [e.clientX, e.clientY];
+      const dbl = now - lastClick < (d.touch ? 380 : 320) && Math.hypot(e.clientX - lastPos[0], e.clientY - lastPos[1]) < (d.touch ? 44 : 20); lastClick = now; lastPos = [e.clientX, e.clientY];
       if (S.scene === 'shelter') Shelter.click(wx, wy, d.b); else if (S.scene === 'scav') Scav.click(wx, wy, d.b, dbl);
-    });
+    };
+    addEventListener('pointerup', release); addEventListener('pointercancel', release);
     cv.addEventListener('wheel', e => { if (!S || S.scene === 'menu') return; e.preventDefault(); Cam.tz = clamp(Cam.tz * (e.deltaY < 0 ? 1.12 : 0.89), S.scene === 'shelter' ? this.minZ() : 0.6, 2.4); }, { passive: false });
     addEventListener('keydown', e => {
-      Audio.init(); const k = e.key.toLowerCase(); this.keys[k] = true;
+      Audio.init(); const k = (e.key || '').toLowerCase(); if (/^(input|textarea|select)$/i.test(e.target && e.target.tagName || '')) return; this.keys[k] = true;
       if (!S || S.scene === 'menu' || S.scene === 'end') return;
+      if (k.startsWith('arrow')) e.preventDefault();
       const ov = document.querySelectorAll('.overlay');
       if (k === 'escape') { if (Shelter.place) { Shelter.place = null; return; } if ($('#ctx')) { UI.closeCtx(); return; } if (ov.length) { const last = ov[ov.length - 1]; if (!last.classList.contains('report') && !last.classList.contains('nightm') && !last.classList.contains('event')) last.close(); return; } UI.pauseMenu(); return; }
       if (ov.length) return;
@@ -8031,13 +8178,13 @@ const Game = {
       if (k === 'h') UI.howTo();
       if (S.scene === 'scav' && k === 'r') { S.scav.run = !S.scav.run; UI.refresh(); }
     });
-    addEventListener('keyup', e => { this.keys[e.key.toLowerCase()] = false; });
+    addEventListener('keyup', e => { this.keys[(e.key || '').toLowerCase()] = false; });
     addEventListener('blur', () => { this.keys = {}; });
   },
 };
 window.addEventListener('load', () => Game.init());
 // debugging / automated verification hook
-window.__uta = { get S() { return S; }, Game, Sim, Scav, Events, UI, Save, Shelter, Nav, actionsFor };
+window.__uta = { get S() { return S; }, Game, Sim, Scav, Events, UI, Save, Shelter, Nav, actionsFor, get Cam() { return Cam; }, floorY, Weather, Audio };
 
 // ===== app.js =====
 // Running as an app of its own: the icon, the install button (Claude desktop app or a browser that can install web apps),
@@ -8070,7 +8217,9 @@ const App = {
     // hosted build: installable from the browser, playable offline
     window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); App.pwa = e; App.show(); });
     window.addEventListener('appinstalled', () => { App.pwa = null; App.show(); });
-    try { if (document.querySelector('link[rel="manifest"]') && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {}
+    // (not inside another site's page, such as the itch.io embed: there the host serves the files and an offline copy would only go stale)
+    let framed = false; try { framed = window.top !== window; } catch (e) { framed = true; }
+    try { if (!framed && document.querySelector('link[rel="manifest"]') && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {}
     this.claude();
   },
   // inside Claude: draw our own install button, and dress the window once it runs as an app
@@ -8144,6 +8293,284 @@ const App = {
   UI.settingsRow = function () { const r = _set.call(this); r.append(el('button', { class: 'msbtn', onclick: () => App.moveSave() }, 'Move a save…')); return r; };
   window.addEventListener('load', () => App.init());
   window.__uta.App = App;
+})();
+
+// ===== fit.js =====
+// ---------- fitting any screen: small windows, embeds, phones and tablets ----------
+// The interface is laid out for at least MINW x MINH. On anything smaller the whole page (body) is scaled down as one
+// piece, so a phone shows the same layout as a small desktop window. The game canvas keeps the real pixels.
+const Fit = {
+  k: 1, w: 1280, h: 720, MINW: 1120, MINH: 540, touch: false, framed: false,
+  apply() {
+    const iw = Math.max(1, innerWidth), ih = Math.max(1, innerHeight);
+    const k = clamp(Math.min(1, iw / this.MINW, ih / this.MINH), 0.3, 1);
+    this.k = k; this.w = iw / k; this.h = ih / k;
+    const b = document.body, st = b.style;
+    st.width = this.w + 'px'; st.height = this.h + 'px'; st.transform = k < 1 ? `scale(${k})` : ''; document.documentElement.style.setProperty('--fk', String(k));
+    b.classList.toggle('fit', k < 1); b.classList.toggle('lowh', this.h < 640); b.classList.toggle('tiny', k < 0.6); b.classList.toggle('tall', ih > iw * 1.15);
+    this.rotate();
+  },
+  // put a floating box (context menu) next to a point given in real screen pixels
+  place(box, x, y, again) {
+    const k = this.k, w = box.offsetWidth, h = box.offsetHeight; const rx = x, ry = y; x /= k; y /= k;
+    if (!again) requestAnimationFrame(() => { if (box.isConnected) this.place(box, rx, ry, true); });   // the caller may still add a line to the box
+    box.style.left = clamp(x + 12, 4, Math.max(4, this.w - w - 4)) + 'px'; box.style.top = Math.max(50, Math.min(y - 10, this.h - h - 4)) + 'px';
+  },
+  // a phone held upright is too narrow for the house: ask for a turn
+  rotate() {
+    const need = this.touch && innerHeight > innerWidth * 1.15 && innerWidth < 700; let o = document.querySelector('#rotate');
+    if (need && !o) { o = el('div', { id: 'rotate' }, el('div', { class: 'rot', html: '<svg viewBox="0 0 64 64" width="84" height="84" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="8" width="20" height="36" rx="3" opacity=".45"/><rect x="8" y="38" width="48" height="20" rx="3"/><path d="M48 14c6 3 9 9 9 16"/><path d="M53 26l4 5 4-6"/></svg>' }), el('b', null, 'Turn your phone sideways'), el('span', null, 'Under the Ash is played in landscape.')); document.body.append(o); }
+    if (o) o.style.display = need ? '' : 'none';
+  },
+  canFull() { const d = document.documentElement; return !!(document.fullscreenEnabled || document.webkitFullscreenEnabled) && !!(d.requestFullscreen || d.webkitRequestFullscreen); },
+  isFull() { return !!(document.fullscreenElement || document.webkitFullscreenElement); },
+  full() {
+    try {
+      if (this.isFull()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+      const d = document.documentElement; const p = (d.requestFullscreen || d.webkitRequestFullscreen).call(d);
+      const lock = () => { try { if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {}); } catch (e) {} };
+      if (p && p.then) p.then(lock).catch(() => {}); else lock();
+    } catch (e) {}
+  },
+  init() {
+    try { this.framed = window.top !== window; } catch (e) { this.framed = true; }
+    try { this.touch = (navigator.maxTouchPoints || 0) > 0 && matchMedia('(pointer:coarse)').matches; } catch (e) {}
+    document.body.classList.toggle('touch', this.touch); document.body.classList.toggle('framed', this.framed);
+    // the first real touch counts even where the media query says otherwise (hybrid laptops)
+    addEventListener('pointerdown', e => { if (e.pointerType === 'touch' && !this.touch) { this.touch = true; document.body.classList.add('touch'); this.rotate(); } }, true);
+    for (const n of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(n, () => { if (Game.resize) Game.resize(); document.querySelectorAll('.fullb').forEach(b => { b.classList.toggle('on', Fit.isFull()); }); });
+    try { if (window.visualViewport) visualViewport.addEventListener('resize', () => { if (Game.resize) Game.resize(); }); } catch (e) {}
+    // sound may only start from a real tap, click or key press; on phones a finger coming up is what counts
+    for (const n of ['pointerup', 'touchend', 'click']) document.addEventListener(n, () => { try { Audio.init(); } catch (e) {} }, true);
+    // gestures belong to the game, not to the page around it
+    document.addEventListener('gesturestart', e => e.preventDefault());
+    document.addEventListener('dblclick', e => { if (!/^(input|textarea)$/i.test(e.target.tagName || '')) e.preventDefault(); });
+    document.addEventListener('contextmenu', e => { if (!/^(input|textarea)$/i.test(e.target.tagName || '')) e.preventDefault(); });
+    if (Game.resize) Game.resize(); else this.apply();
+  },
+};
+(() => {
+  // a fullscreen button on the title, in the top bar and in the settings, wherever the browser allows it
+  const fb = (label) => el('button', { class: 'fullb ib' + (Fit.isFull() ? ' on' : ''), title: 'Fullscreen', onclick: () => Fit.full(), html: ico('full') + (label ? `<span>${label}</span>` : '') });
+  const _hud = UI.showHUD;
+  UI.showHUD = function (kind) { _hud.call(this, kind); const tb = $('#topbtns'); if (tb && Fit.canFull() && (Fit.touch || Fit.framed)) tb.insertBefore(fb(''), tb.lastChild); };
+  const _set = UI.settingsRow;
+  UI.settingsRow = function () { const r = _set.call(this); if (Fit.canFull()) r.append(el('button', { class: 'msbtn', onclick: () => Fit.full() }, 'Fullscreen on / off')); return r; };
+  const _how = UI.howTo;
+  UI.howTo = function () {
+    const r = _how.apply(this, arguments); if (!Fit.touch) return r;
+    const m = [...document.querySelectorAll('.overlay .modal')].pop();
+    if (m && !m.querySelector('.touchhow')) { const h = m.querySelector('h2'); const box = el('div', { class: 'touchhow', html: `<b>On a touch screen</b><span>Tap a person to select them, then tap an object or a spot on the floor.</span><span>Drag with one finger to look around the house. Pinch with two fingers to zoom.</span><span>Tap an icon to see what it means. Hold a finger on a button to read its hint.</span><span>While scavenging, double-tap to run.</span>` }); if (h) h.after(box); else m.prepend(box); }
+    return r;
+  };
+  window.addEventListener('load', () => Fit.init());
+  window.__uta.Fit = Fit;
+})();
+ICONS.full = '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="#e8dcc2" stroke-width="2.2"/>';
+ICON_TIP.full = 'Fullscreen';
+
+// ===== daily.js =====
+// ---------- the daily challenge (one shared siege per day) and the feedback button ----------
+// There is no server. "Shared" means: the date decides the seed, and the seed decides the people, the starting season,
+// what lies in the cellar, every ruin on the map, the weather ahead and the days on which someone knocks.
+// Results are kept in this browser and compared by sharing them (the game's page, a chat, anywhere).
+ICONS.daily = '<rect x="4" y="5" width="16" height="15" rx="2" fill="#e8dcc0"/><path d="M4 9h16" fill="none"/><path d="M8 3v4M16 3v4" fill="none"/><path d="M12 11c2 2 3 3 3 5a3 3 0 0 1-6 0c0-1 .6-1.8 1.4-2.6.2 1 .8 1.3 1.2 1.2-.3-1.3-.2-2.4.400-3.600z" fill="#e0903a"/>';
+ICONS.feedback = '<path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="#e8dcc0"/><path d="M7 9h10M7 12.500h7" fill="none"/>';
+ICONS.share = '<circle cx="6" cy="12" r="2.6" fill="#e8dcc0"/><circle cx="17" cy="6" r="2.6" fill="#e8dcc0"/><circle cx="17" cy="18" r="2.6" fill="#e8dcc0"/><path d="M8.3 10.800l6.4-3.600M8.3 13.200l6.4 3.6" fill="none"/>';
+ICON_TIP.daily = 'Daily challenge'; ICON_TIP.feedback = 'Feedback'; ICON_TIP.share = 'Share';
+
+const Daily = {
+  KEY: 'uta_daily', mem: null,
+  // the UTC date, so the day turns over at the same moment for everyone
+  id(d) { return (d || new Date()).toISOString().slice(0, 10); },
+  nice(id, long) { try { return new Date(id + 'T12:00:00Z').toLocaleDateString('en-GB', long ? { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' } : { day: 'numeric', month: 'short', timeZone: 'UTC' }); } catch (e) { return id; } },
+  seed(id) { let h = 2166136261; const s = 'under-the-ash:' + id; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) % 999999937; },
+  mix(seed, n) { let h = Math.imul((seed ^ Math.imul(n | 0, 0x9e3779b1)) | 0, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16; return h >>> 0; },
+  // everything about a given day's start
+  plan(id) {
+    id = id || this.id(); const seed = this.seed(id), r = makeRng(this.mix(seed, 1));
+    const n = +r.weighted({ 3: 6, 4: 2, 2: 1 });
+    const group = r.shuffle(CHARACTERS.map(c => c.id)).slice(0, n);
+    const season = r.pick([0, 0, 1, 2, 2]), seasonDay = r.int(3, 9);
+    const extra = {}; const pool = ['wood', 'scrap', 'cloth', 'water', 'canned', 'nails', 'herbs', 'candle', 'coffee', 'cigs', 'bandage', 'book', 'rope', 'salt', 'flour'].filter(k => ITEMS[k]);
+    for (let i = 0, m = r.int(1, 3); i < m; i++) { const k = r.pick(pool); extra[k] = (extra[k] || 0) + (/wood|scrap|nails/.test(k) ? 2 : 1); }
+    return { id, seed, group, season, seasonDay, extra };
+  },
+  // run fn with a random stream that depends only on today's seed and n, then put the game's own stream back
+  with(n, fn) { const keep = RNG; RNG = makeRng(this.mix(S.seed, n)); try { return fn(); } finally { RNG = keep; } },
+  // ----- results, kept in this browser -----
+  rec() { if (this.mem) return this.mem; let r = {}; try { r = JSON.parse(localStorage.getItem(this.KEY) || '{}') || {}; } catch (e) {} if (typeof r !== 'object' || Array.isArray(r)) r = {}; return this.mem = r; },
+  put() { const r = this.rec(); const ks = Object.keys(r).sort(); while (ks.length > 120) delete r[ks.shift()]; try { localStorage.setItem(this.KEY, JSON.stringify(r)); } catch (e) {} },
+  // write down how far the running daily game has come
+  note(over) {
+    if (!S || !S.daily) return null; const r = this.rec(), e = r[S.daily.id] || (r[S.daily.id] = { best: 0, tries: 1 }); const days = Math.max(0, S.day - 1);
+    if (S.daily.n === 1) { e.first = days; if (over) e.firstOver = 1; }
+    if (days > (e.best || 0)) { e.best = days; e.bestN = S.daily.n; }
+    e.last = days; if (over) e.over = (e.over || 0) + 1; this.put(); return e;
+  },
+  start(id) {
+    const P = this.plan(id); const r = this.rec(), e = r[P.id] || (r[P.id] = { best: 0, tries: 0 }); e.tries = (e.tries || 0) + 1; this.put();
+    Game.start('unlimited', P.group, { seed: P.seed, season: P.season, seasonDay: P.seasonDay, extra: P.extra, daily: { id: P.id, n: e.tries } });
+  },
+  days(n) { return n === 1 ? '1 day' : n + ' days'; },
+  left() { const now = new Date(); const next = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1); const s = Math.max(0, Math.floor((next - now) / 1000)); return String(Math.floor(s / 3600)).padStart(2, '0') + ':' + String(Math.floor(s / 60) % 60).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); },
+  shareText(id, days, n, alive) {
+    return `Under the Ash, daily challenge ${id}: my household ${alive ? 'has lasted' : 'lasted'} ${this.days(days)}${alive ? ' and is still alive' : ''}${n > 1 ? ` (attempt ${n})` : ' on the first attempt'}. Same people, same house, same ruins for everyone today. Can you last longer?\n${Feedback.page()}`;
+  },
+  async share(text, btn) {
+    const done = (t) => { if (btn) { const old = btn.innerHTML; btn.innerHTML = ico('check') + `<span>${t}</span>`; setTimeout(() => { if (btn.isConnected) btn.innerHTML = old; }, 2200); } else UI.toast(t, 'good'); };
+    try { if (Fit.touch && navigator.share) { await navigator.share({ text }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+    if (await Feedback.copy(text)) done('Copied'); else UI.modal('Your result', el('div', null, el('p', { class: 'small dim' }, 'Select the text and copy it.'), el('textarea', { class: 'fbtext', rows: 4, readonly: '' }, text)), [{ label: 'Close' }]);
+  },
+  // ----- the panel on the title screen -----
+  panel() {
+    const P = this.plan(), e = this.rec()[P.id]; const body = el('div', { class: 'dailyp' });
+    const sv = Save.list().find(s => !s.empty && s.slot === 0 && s.daily === P.id);
+    body.append(el('div', { class: 'dhead' }, el('div', { class: 'ddate', html: ico('daily') + `<b>${this.nice(P.id, true)}</b>` }), el('div', { class: 'dnext small dim' }, 'Next one in ', el('b', { class: 'dleft' }, this.left()))));
+    body.append(el('p', { class: 'dlead' }, 'One siege a day, the same for everyone: the same people, the same house, the same ruins, the same weather ahead. Unlimited Survival rules. Count the days you last and compare.'));
+    const who = el('div', { class: 'dwho' });
+    for (const cid of P.group) { const c = CHARACTERS.find(x => x.id === cid); const cv = el('canvas', { width: 66, height: 84 }); who.append(el('div', { class: 'dper' }, cv, el('div', null, el('b', null, c.name), el('div', { class: 'small' }, TRAITS[c.trait].n + (c.vice ? ' · ' + TRAITS[c.vice].n : '')), el('div', { class: 'small dim' }, c.bio)))); try { Art.portrait(cv, { cid: c.id, col: c.col, hair: c.hair, fem: c.fem, mood: 60 }); } catch (er) {} }
+    body.append(who);
+    const toWinter = P.season === 3 ? 0 : (2 - P.season) * 14 + (15 - P.seasonDay);
+    body.append(el('div', { class: 'dfacts' },
+      el('span', { class: 'dchip', html: ico(P.season === 1 ? 'sun' : P.season === 2 ? 'rain' : 'cloud') + `${SEASONS[P.season].n}, winter in ${this.days(toWinter)}` }),
+      el('span', { class: 'dchip', html: ico('people') + `${P.group.length} people` }),
+      el('span', { class: 'dchip', html: ico('storage') + 'In the cellar: ' + Object.entries(P.extra).map(([k, n]) => `${n} ${ITEMS[k].n.toLowerCase()}`).join(', ') })));
+    body.append(el('div', { class: 'drec' }, e && e.tries ? el('span', { html: `${ico('star')} Your best today: <b>${this.days(e.best || 0)}</b>` + (e.tries > 1 ? ` in ${e.tries} attempts` + (e.first != null ? ` (first attempt: ${this.days(e.first)})` : '') : '') }) : el('span', { class: 'dim' }, 'You have not played today\'s challenge yet. The first attempt is the one that counts most.'),
+      e && e.tries && (e.best || 0) > 0 ? el('button', { class: 'ib', onclick: (ev) => this.share(this.shareText(P.id, e.best, e.bestN || 1, false), ev.currentTarget), html: ico('share') + '<span>Share</span>' }) : null));
+    const past = Object.entries(this.rec()).filter(([k, v]) => k !== P.id && v && v.tries).sort((a, b) => a[0] < b[0] ? 1 : -1).slice(0, 7);
+    if (past.length) body.append(el('div', { class: 'dpast' }, el('span', { class: 'small dim' }, 'Earlier days'), ...past.map(([k, v]) => el('span', { class: 'dchip', title: `${this.nice(k, true)}: best ${this.days(v.best || 0)} in ${v.tries} attempt${v.tries > 1 ? 's' : ''}` }, this.nice(k) + ' · ' + (v.best || 0)))));
+    const btns = [{ label: 'Back' }];
+    if (sv) { btns.push({ label: `Start over (attempt ${(e && e.tries || 0) + 1})`, run: () => this.start(P.id) }); btns.push({ label: `Continue, day ${sv.day}`, cls: 'primary', run: () => Game.loadSlot(0) }); }
+    else btns.push({ label: e && e.tries ? `Try again (attempt ${e.tries + 1})` : 'Begin today\'s siege', cls: 'primary', run: () => this.start(P.id) });
+    const ov = UI.modal('Daily challenge', body, btns, 'dailym');
+    const tick = setInterval(() => { const x = ov.querySelector('.dleft'); if (!ov.isConnected || !x) { clearInterval(tick); return; } x.textContent = this.left(); if (this.id() !== P.id) { clearInterval(tick); ov.close(); this.panel(); } }, 1000);
+  },
+  // the block on the ending screen
+  endBlock() {
+    const d = S.daily, e = this.note(true), days = Math.max(0, S.day - 1);
+    return el('div', { class: 'dend' },
+      el('div', { class: 'dendh', html: ico('daily') + `<span>Daily challenge · ${this.nice(d.id, true)}</span>` }),
+      el('div', { class: 'dendn' }, el('b', null, String(days)), el('span', null, days === 1 ? 'day survived' : 'days survived')),
+      el('div', { class: 'small dim' }, d.n > 1 ? `Attempt ${d.n}. Your best today: ${this.days(e.best || 0)}` + (e.first != null ? `, first attempt ${this.days(e.first)}.` : '.') : 'Your first attempt today, the one that counts most.'),
+      el('div', { class: 'dendb' }, el('button', { class: 'ib primary', onclick: (ev) => this.share(this.shareText(d.id, days, d.n, false), ev.currentTarget), html: ico('share') + '<span>Share the result</span>' }), el('span', { class: 'small dim' }, 'Post it on the game\'s page and see how long others lasted.')));
+  },
+};
+
+// ---------- feedback: there is no server, so a note is written here and posted by the player on the game's own page ----------
+const Feedback = {
+  // the public page of the game. Embedded on itch.io the page that embeds us is the one to send people to.
+  page() {
+    try {
+      const refs = [document.referrer || ''].concat(location.ancestorOrigins ? Array.from(location.ancestorOrigins) : []);
+      for (const r of refs) { const m = /^https:\/\/([a-z0-9-]+)\.itch\.io(\/[a-z0-9_-]+)?/i.exec(r); if (m && m[1] !== 'html-classic' && m[1] !== 'html') return `https://${m[1]}.itch.io${m[2] || '/' + RELEASE.itchSlug}`; }
+    } catch (e) {}
+    return RELEASE.page;
+  },
+  onItch() { return /\.itch\.io\//.test(this.page() + '/'); },
+  dest() {
+    if (RELEASE.feedbackForm) return { kind: 'form', label: 'Open the feedback form', note: 'Opens a short form with your note already filled in. Nothing is sent until you press Submit there.' };
+    if (this.onItch()) return { kind: 'itch', label: 'Copy and open the comments', note: 'Your note is copied. Paste it into a comment on the game\'s page: that is where the author reads feedback and where players compare notes.' };
+    return { kind: 'issues', label: 'Open a note on GitHub', note: 'Opens the game\'s public tracker with your note filled in (needs a free GitHub account). Or copy the text and send it any way you like.' };
+  },
+  url(text, mood) {
+    const d = this.dest();
+    if (d.kind === 'form') return RELEASE.feedbackForm + (RELEASE.feedbackField ? (RELEASE.feedbackForm.includes('?') ? '&' : '?') + RELEASE.feedbackField + '=' + encodeURIComponent(text) : '');
+    if (d.kind === 'itch') return this.page() + '#comments';
+    return RELEASE.issues + '?title=' + encodeURIComponent('Feedback' + (mood ? ': ' + mood : '')) + '&body=' + encodeURIComponent(text);
+  },
+  tech() {
+    const ua = navigator.userAgent || ''; const br = /Edg\//.test(ua) ? 'Edge' : /OPR\//.test(ua) ? 'Opera' : /Firefox\//.test(ua) ? 'Firefox' : /Chrome\//.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : 'browser';
+    const os = /Android/.test(ua) ? 'Android' : /iPhone|iPad|iPod/.test(ua) ? 'iOS' : /Mac/.test(ua) ? 'macOS' : /Windows/.test(ua) ? 'Windows' : /Linux/.test(ua) ? 'Linux' : '';
+    const g = S && S.survivors ? `${S.daily ? 'daily ' + S.daily.id : S.mode === 'unlimited' ? 'Unlimited' : 'Story'}, day ${S.day}, ${S.survivors.filter(s => s.alive).length} alive` : 'title screen';
+    return `[Under the Ash ${RELEASE.version} · ${g} · ${br}${os ? ' on ' + os : ''} · ${innerWidth}x${innerHeight}${Fit.touch ? ' touch' : ''}${Fit.framed ? ' embedded' : ''}${window.__utaErrs && __utaErrs.length ? ' · error: ' + __utaErrs[__utaErrs.length - 1].slice(0, 140) : ''}]`;
+  },
+  async copy(text) {
+    try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(text); return true; } } catch (e) {}
+    try { const ta = el('textarea', { style: 'position:fixed;left:0;top:0;opacity:0;width:10px;height:10px' }); ta.value = text; document.body.append(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length); const ok = document.execCommand('copy'); ta.remove(); return !!ok; } catch (e) { return false; }
+  },
+  open() {
+    const d = this.dest(); let mood = '';
+    const body = el('div', { class: 'fbp' });
+    const moods = ['Loved it', 'Good', 'Mixed', 'Not for me'];
+    const mrow = el('div', { class: 'fbmood' }, ...moods.map(m => el('button', { class: 'fbm', onclick: (e) => { mood = mood === m ? '' : m; mrow.querySelectorAll('.fbm').forEach(b => b.classList.toggle('on', b.textContent === mood)); sync(); } }, m)));
+    const ta = el('textarea', { class: 'fbtext', rows: 6, maxlength: 3000, spellcheck: 'true', placeholder: 'What worked, what annoyed you, what would you add? Bug reports are welcome too.' });
+    const tech = el('input', { type: 'checkbox' }); tech.checked = true;
+    const go = el('a', { class: 'btn primary fbgo', target: '_blank', rel: 'noopener', href: '#' }, d.label);
+    const cp = el('button', { onclick: async () => { const ok = await this.copy(text()); msg.textContent = ok ? 'Copied.' : 'Could not copy. Select the text in the box and copy it by hand.'; } }, 'Copy the text');
+    const msg = el('div', { class: 'small dim fbmsg' }, d.note);
+    const text = () => (mood ? mood + '. ' : '') + ta.value.trim() + (tech.checked ? '\n\n' + this.tech() : '');
+    const sync = () => { go.href = this.url(text(), mood); };
+    ta.addEventListener('input', sync); tech.addEventListener('change', sync);
+    go.addEventListener('click', () => { sync(); if (d.kind === 'itch') this.copy(text()); try { localStorage.setItem('uta_fb', '1'); } catch (e) {} msg.textContent = d.kind === 'itch' ? 'Copied. The game\'s page opens in a new tab: paste your note into a comment there.' : 'Thank you. The page opens in a new tab.'; });
+    body.append(el('p', { class: 'fblead' }, 'This game is made by one person with a lot of help from AI, and it gets better only if players say what they think. Two lines are plenty.'),
+      el('div', { class: 'fbq small dim' }, 'How was it for you?'), mrow, ta,
+      el('label', { class: 'fbtech small' }, tech, ' Add the game version, mode, day, browser and screen size (helps with bugs)'),
+      el('div', { class: 'fbrow' }, go, cp), msg);
+    UI.modal('Tell us what you think', body, [{ label: 'Close' }], 'fbmodal'); sync();
+    if (!Fit.touch) setTimeout(() => { try { ta.focus(); } catch (e) {} }, 60);
+  },
+};
+
+(() => {
+  // the same weather and the same knocks on the door for everyone who plays the day
+  const _ens = Weather.ensure;
+  Weather.ensure = function () {
+    if (!S || !S.daily) return _ens.call(this);
+    if (!S.fc) S.fc = [];
+    while (S.fc.length < 3) { S.fcN = (S.fcN || 0) + 1; Daily.with(7000 + S.fcN, () => S.fc.push(this.gen(this.seasonAhead(S.fc.length + 1), S.fc[S.fc.length - 1]))); }
+  };
+  const _plan = Events.planDay;
+  Events.planDay = function () { if (!S || !S.daily) return _plan.apply(this, arguments); return Daily.with(9000 + S.day, () => _plan.apply(this, arguments)); };
+  const _night = Events.resolveNight;
+  Events.resolveNight = function () {
+    const r = _night.apply(this, arguments);
+    try {
+      if (S && S.daily) { const e = Daily.note(false); const d = S.day - 1; if (Array.isArray(r) && alive().length && (d === 1 || d % 5 === 0 || d === e.best && S.daily.n > 1 && d > 1)) r.push(`${ico('daily')} Daily challenge: <b>${Daily.days(d)}</b> behind you.` + (S.daily.n > 1 && e.best > d ? ` Your best today is ${Daily.days(e.best)}.` : '')); }
+      if (S && S.day === 4 && !S.flags.fbAsk) { S.flags.fbAsk = 1; let seen = null; try { seen = localStorage.getItem('uta_fb'); } catch (e) {} if (!seen) setTimeout(() => UI.toast(`${ico('feedback')} Three days in. If something delights or annoys you, the menu has a feedback button.`), 4000); }
+    } catch (e) { console.error(e); }
+    return r;
+  };
+  // ending: the result of the day and a way to say what you think
+  const _end = Game.ending;
+  Game.ending = function (kind) {
+    const daily = S && S.daily; _end.call(this, kind);
+    const box = $('#ending'); if (!box) return; const mb = box.querySelector('.mbtns');
+    try { if (daily && mb) box.insertBefore(Daily.endBlock(), mb); } catch (e) { console.error(e); }
+    if (mb) { mb.prepend(el('button', { onclick: () => Feedback.open(), html: ico('feedback') + ' Leave feedback' })); if (!daily && kind !== 'ceasefire') mb.prepend(el('button', { onclick: () => { Game.toMenu(); Daily.panel(); }, html: ico('daily') + ' Try the daily challenge' })); }
+  };
+  // title: the daily challenge under New game, feedback at the end, version in the corner
+  const _menu = Game.toMenu;
+  Game.toMenu = function () {
+    _menu.call(this); const mb = document.querySelector('#title .menubtns'); if (!mb || mb.querySelector('#dailyb')) return;
+    const e = Daily.rec()[Daily.id()]; const ng = [...mb.children].find(b => b.textContent === 'New game');
+    const db = el('button', { id: 'dailyb', onclick: () => Daily.panel(), html: `<span>Daily challenge</span><small>${Daily.nice(Daily.id())}${e && e.tries ? ' · your best: ' + Daily.days(e.best || 0) : ' · same siege for everyone'}</small>` });
+    if (ng) ng.after(db); else mb.append(db);
+    const st = [...mb.children].find(b => b.textContent === 'Settings'); const fb = el('button', { id: 'fbb', onclick: () => Feedback.open() }, 'Feedback');
+    if (st) st.after(fb); else mb.append(fb);
+    for (const b of mb.children) if (/^(Load game|How to play|Settings|Feedback)$/.test(b.textContent)) b.classList.add('half');
+    const cr = document.querySelector('#title .credits'); if (cr) cr.append(el('span', { class: 'ver' }, ' Version ' + RELEASE.version + '.'));
+    if (window.__utaNoStore && cr) cr.append(el('div', { class: 'nostore' }, 'This browser does not let the game store anything here, so saved games last only until you close the page. Settings has "Move a save" to carry one out as a code.'));
+  };
+  const _pause = UI.pauseMenu;
+  UI.pauseMenu = function () {
+    _pause.apply(this, arguments); const pm = [...document.querySelectorAll('.overlay .pmenu')].pop(); if (!pm || pm.querySelector('.fbopen')) return;
+    pm.append(el('button', { class: 'fbopen msbtn', onclick: () => Feedback.open(), html: ico('feedback') + ' Send feedback' }));
+    if (S && S.daily) pm.prepend(el('div', { class: 'small dim pdaily', html: `${ico('daily')} Daily challenge of ${Daily.nice(S.daily.id, true)}, attempt ${S.daily.n}. Day ${S.day}.` }));
+  };
+  const _how = UI.howTo;
+  UI.howTo = function () {
+    const r = _how.apply(this, arguments); const m = [...document.querySelectorAll('.overlay .modal')].pop();
+    if (m && !m.querySelector('.dailyhow')) { const box = el('div', { class: 'touchhow dailyhow', html: `<b>${ico('daily', 'nt')} Daily challenge</b><span>Every day the title screen offers one siege that is the same for all players: the same people, house, ruins and weather. It runs by Unlimited Survival rules. Share how many days you lasted and compare with others.</span>` }); const mb = m.querySelector('.mbtns'); if (mb) m.insertBefore(box, mb); else m.append(box); }
+    return r;
+  };
+  // a small mark in the day line while a daily game runs
+  const _ref = UI.refresh;
+  UI.refresh = function (force) {
+    _ref.call(this, force); if (!S || !S.daily) return; const di = $('#dayinfo'); if (!di || !di.firstChild || di.querySelector('.dly')) return;
+    const c = el('span', { class: 'dchip dly', title: `Daily challenge of ${Daily.nice(S.daily.id, true)}. Everyone who plays today started from this same morning.`, html: ico('daily', 'nt') }); di.insertBefore(c, di.children[1] || null);
+  };
+  window.__uta.Daily = Daily; window.__uta.Feedback = Feedback;
 })();
 </script>
 </body>
